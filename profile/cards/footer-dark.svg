@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="96" viewBox="0 0 1280 96">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pop {
+      0%, 10% { opacity: 0; transform: scale(0.6); }
+      18%, 85% { opacity: 1; transform: scale(1); }
+      95%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeLine {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 86% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: pop 12s infinite ease-out both; }
+    .ln { animation: fadeLine 12s infinite ease-out both; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .ln { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="94" rx="16" fill="#121008" stroke="#2E2814" stroke-width="2"/>
+  
+      <text x="48" y="52" font-size="15" font-weight="700" fill="#FCF9EE">$ git push origin main</text>
+      <rect class="sq" x="290" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:0.00s"/><rect class="sq" x="312" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:0.08s"/><rect class="sq" x="334" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:0.16s"/><rect class="sq" x="356" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:0.24s"/><rect class="sq" x="378" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:0.32s"/><rect class="sq" x="400" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:0.40s"/><rect class="sq" x="422" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:0.48s"/><rect class="sq" x="444" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:0.56s"/><rect class="sq" x="466" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:0.64s"/><rect class="sq" x="488" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:0.72s"/><rect class="sq" x="510" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:0.80s"/><rect class="sq" x="532" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:0.88s"/><rect class="sq" x="554" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:0.96s"/><rect class="sq" x="576" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:1.04s"/><rect class="sq" x="598" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:1.12s"/><rect class="sq" x="620" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:1.20s"/><rect class="sq" x="642" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:1.28s"/><rect class="sq" x="664" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:1.36s"/><rect class="sq" x="686" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:1.44s"/><rect class="sq" x="708" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:1.52s"/><rect class="sq" x="730" y="38" width="16" height="16" rx="3" fill="#4A3C0E" style="animation-delay:1.60s"/><rect class="sq" x="752" y="38" width="16" height="16" rx="3" fill="#8F6D00" style="animation-delay:1.68s"/><rect class="sq" x="774" y="38" width="16" height="16" rx="3" fill="#D9A404" style="animation-delay:1.76s"/><rect class="sq" x="796" y="38" width="16" height="16" rx="3" fill="#FFD54F" style="animation-delay:1.84s"/>
+      <text class="ln" x="1232" y="52" font-size="15" fill="#FFD54F" text-anchor="end" style="animation-delay:2.1s">Everything up-to-date</text>
+    
+</svg>

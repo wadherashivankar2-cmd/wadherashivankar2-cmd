@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="240" viewBox="0 0 1280 240">
+  <style>
+    text { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    @keyframes pop {
+      0%, 10% { opacity: 0; transform: scale(0.6); }
+      18%, 85% { opacity: 1; transform: scale(1); }
+      95%, 100% { opacity: 0; transform: scale(0.6); }
+    }
+    @keyframes fadeLine {
+      0%, 8% { opacity: 0; transform: translateY(6px); }
+      18%, 86% { opacity: 1; transform: translateY(0); }
+      96%, 100% { opacity: 0; transform: translateY(6px); }
+    }
+    .sq { transform-box: fill-box; transform-origin: center; animation: pop 12s infinite ease-out both; }
+    .ln { animation: fadeLine 12s infinite ease-out both; }
+    @media (prefers-reduced-motion: reduce) {
+      .sq, .ln { animation: none !important; opacity: 1 !important; transform: none !important; }
+    }
+    
+  </style>
+  <rect x="1" y="1" width="1278" height="238" rx="16" fill="#121008" stroke="#2E2814" stroke-width="2"/>
+  <text x="48" y="48" font-size="16" font-weight="700" fill="#FFD54F">$ git log --graph --oneline -4</text>
+        <line x1="60" y1="72" x2="60" y2="100" stroke="#8F6D00" stroke-width="2"/>
+        <circle class="sq" cx="60" cy="86" r="5" fill="#FFD54F" style="animation-delay:0.20s"/>
+        <text class="ln" x="84" y="92" font-size="15" fill="#D9A404" style="animation-delay:0.20s">0d90f4e</text>
+        <text class="ln" x="170" y="92" font-size="15" fill="#FCF9EE" style="animation-delay:0.20s">feat: building MeshMat, HerzSync &amp; sharpening Java DSA (HEAD -&gt; main)</text>
+        <text class="ln" x="1230" y="92" font-size="13" fill="#A89F80" text-anchor="end" style="animation-delay:0.20s">2026-12</text>
+      
+        <line x1="60" y1="108" x2="60" y2="136" stroke="#8F6D00" stroke-width="2"/>
+        <circle class="sq" cx="60" cy="122" r="5" fill="#D9A404" style="animation-delay:0.45s"/>
+        <text class="ln" x="84" y="128" font-size="15" fill="#D9A404" style="animation-delay:0.45s">95d1d8d</text>
+        <text class="ln" x="170" y="128" font-size="15" fill="#FCF9EE" style="animation-delay:0.45s">docs: prepping for Azure AZ-104 &amp; DevOps pipelines</text>
+        <text class="ln" x="1230" y="128" font-size="13" fill="#A89F80" text-anchor="end" style="animation-delay:0.45s">2026-11</text>
+      
+        <line x1="60" y1="144" x2="60" y2="172" stroke="#8F6D00" stroke-width="2"/>
+        <circle class="sq" cx="60" cy="158" r="5" fill="#D9A404" style="animation-delay:0.70s"/>
+        <text class="ln" x="84" y="164" font-size="15" fill="#D9A404" style="animation-delay:0.70s">d805293</text>
+        <text class="ln" x="170" y="164" font-size="15" fill="#FCF9EE" style="animation-delay:0.70s">ship: ANIDost full-stack anime platform</text>
+        <text class="ln" x="1230" y="164" font-size="13" fill="#A89F80" text-anchor="end" style="animation-delay:0.70s">2026-09</text>
+      
+        <line x1="60" y1="180" x2="60" y2="208" stroke="#8F6D00" stroke-width="2"/>
+        <circle class="sq" cx="60" cy="194" r="5" fill="#D9A404" style="animation-delay:0.95s"/>
+        <text class="ln" x="84" y="200" font-size="15" fill="#D9A404" style="animation-delay:0.95s">470d598</text>
+        <text class="ln" x="170" y="200" font-size="15" fill="#FCF9EE" style="animation-delay:0.95s">init: started B.E. CSE at SJBIT &amp; cloud engineering</text>
+        <text class="ln" x="1230" y="200" font-size="13" fill="#A89F80" text-anchor="end" style="animation-delay:0.95s">2024-09</text>
+      
+</svg>

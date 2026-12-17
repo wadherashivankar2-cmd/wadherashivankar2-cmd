@@ -1,0 +1,71 @@
+{
+  "username": "wadherashivankar2-cmd",
+  "fullName": "Shivankar Wadhera",
+  "headerName": "SHIV",
+  "role": "Cloud, DevOps & ML Engineer",
+  "location": "Bengaluru, India",
+  "about": [
+    { "msg": "feat: building MeshMat, HerzSync & sharpening Java DSA", "date": "2026-12" },
+    { "msg": "docs: prepping for Azure AZ-104 & DevOps pipelines", "date": "2026-11" },
+    { "msg": "ship: ANIDost full-stack anime platform", "date": "2026-09" },
+    { "msg": "init: started B.E. CSE at SJBIT & cloud engineering", "date": "2024-09" }
+  ],
+  "stack": [
+    { "name": "Azure", "slug": "microsoftazure" },
+    { "name": "AWS", "slug": "amazonaws" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "ML", "slug": "scikitlearn" },
+    { "name": "Python", "slug": "python" },
+    { "name": "Java", "slug": "openjdk" },
+    { "name": "C", "slug": "c" },
+    { "name": "Go", "slug": "go" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "SQL", "slug": "postgresql" },
+    { "name": "KQL", "slug": "kql" }
+  ],
+  "projects": [
+    {
+      "name": "MeshMat",
+      "url": "https://github.com/wadherashivankar2-cmd/MeshMat",
+      "description": "Interactive web experience featuring real-time football rendering.",
+      "language": "JavaScript",
+      "tags": ["Web", "Playwright", "CI"]
+    },
+    {
+      "name": "HerzSync",
+      "url": "https://github.com/wadherashivankar2-cmd/HerzSync",
+      "description": "Synchronized real-time system & workflow coordination tool.",
+      "language": "TypeScript",
+      "tags": ["Sync", "Systems", "DevOps"]
+    },
+    {
+      "name": "ANIDost",
+      "url": "https://github.com/wadherashivankar2-cmd/ANIDost",
+      "description": "Full-stack anime tracking & hybrid ML recommendation platform.",
+      "language": "Python",
+      "tags": ["FastAPI", "React", "Supabase"]
+    }
+  ],
+  "links": [
+    { "name": "X / Twitter", "url": "https://x.com/Shivankar_w", "slug": "x" },
+    { "name": "GitHub", "url": "https://github.com/wadherashivankar2-cmd", "slug": "github" },
+    { "name": "Email", "url": "mailto:wadherashivankar2@gmail.com", "slug": "gmail" }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FCF9EE",
+      "border": "#E8DFC0",
+      "text": "#1C1808",
+      "muted": "#6E6548",
+      "squares": ["#F2EBD1", "#FCE79E", "#F8C943", "#E09F00", "#A67000"]
+    },
+    "dark": {
+      "card": "#121008",
+      "border": "#2E2814",
+      "text": "#FCF9EE",
+      "muted": "#A89F80",
+      "squares": ["#1F1B0E", "#4A3C0E", "#8F6D00", "#D9A404", "#FFD54F"]
+    }
+  }
+}

@@ -1,17 +1,21 @@
-﻿# Shivankar Wadhera
+# Shivankar Wadhera
 
-CSE undergrad in Bengaluru · Aspiring **SRE / DevOps / MLOps** engineer.  
-Focused on keeping production systems reliable, automating workflows, and learning cloud & ML infrastructure by shipping real projects.
+CSE undergrad in Bengaluru · Aspiring SRE / DevOps / MLOps engineer.  
+Focused on keeping systems reliable, automating workflows, and building practical cloud, ML, and web applications.
 
-### What I'm Working On
-- **MeshMat** — Full-stack grassroots football platform (Next.js, FastAPI, Turso/libSQL, Playwright CI/CD) supporting 5v5–11v11 formats and tactical pass simulation.
-- **Cloud & Infra** — Hands-on with Azure (prepping for AZ-104), AWS, GCP, Docker, and Linux fundamentals.
-- **ML & Tooling** — Exploring ML fundamentals and local-first AI workflows alongside Go, Python, Java, and C.
+## What I'm Working On
 
-### Stack
-- **Languages:** Python, Go (learning), Java, C, TypeScript
-- **Cloud & Ops:** Azure, AWS, GCP, Docker, GitHub Actions, Linux
-- **Web & Data:** FastAPI, Next.js, PostgreSQL, Turso (libSQL), Supabase
+- **MeshMat** — Interactive web & football rendering project with automated testing and CI workflows.
+- **HerzSync** — Synchronized workflow and real-time coordination tooling.
+- **ANIDost** — Full-stack anime tracking and hybrid recommendation platform.
+- **Cloud & ML** — Hands-on work across **Azure** (AZ-104 prep), **AWS**, **Docker**, and applied ML/AI workflows.
 
-### Connect
-- Building in public & shipping projects consistently.
+## Stack
+
+- **Languages:** Python, Java, C, Go, JavaScript, TypeScript
+- **Cloud, DevOps & Data:** Docker, Git, GitHub, SQL, KQL, Azure, AWS
+
+## Connect
+
+- **Email:** wadherashivankar2@gmail.com
+- **X:** [@Shivankar_w](https://x.com/Shivankar_w)
